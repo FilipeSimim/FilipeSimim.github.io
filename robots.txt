@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://filipesimim.github.io/sitemap.xml
