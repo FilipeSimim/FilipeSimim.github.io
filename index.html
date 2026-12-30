@@ -43,31 +43,55 @@
     }
     </script>
     <link rel="stylesheet" href="styles.css">
+    <script src="portfolio.js" defer></script>
 </head>
 <body>
 <header class="header"><div class="shell nav">
-    <a class="brand" href="#inicio" aria-label="Filipe Simim, início">FS<span>.</span></a>
-    <nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+    <a class="brand" href="#inicio" aria-label="Filipe Simim, início"><span>F</span><span>S</span><i>.</i></a>
+    <nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#jogo">Laboratório</a><a href="#contato">Contato</a></nav>
     <a class="top-contact" href="https://wa.me/5531998586832?text=Ol%C3%A1%20Filipe%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20sistema.">Orçamento no WhatsApp</a>
 </div></header>
 <main id="inicio">
     <section class="hero shell">
-        <div class="hero-copy"><p class="availability"><span></span> Disponível para novos projetos</p><h1>Filipe<br><em>Simim.</em></h1>
-            <p class="hero-lead">Desenvolvo sistemas web sob medida que transformam rotinas de trabalho em soluções digitais.</p>
-            <p class="hero-detail">Sistemas de gestão, SaaS, dashboards e automação para empresas e pequenos negócios em Minas Gerais e no Brasil.</p>
-            <div class="hero-actions"><a class="button accent" href="#projetos">Conhecer projetos</a><a class="button ghost" href="https://wa.me/5531998586832?text=Ol%C3%A1%20Filipe%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20sistema.">Vamos conversar</a></div>
+        <div class="hero-copy">
+            <div class="hero-topline"><span>Desenvolvedor de sistemas · MG</span><p class="availability"><span></span> Disponível para projetos</p></div>
+            <h1 class="name" aria-label="Filipe Simim"><span class="name-line" aria-hidden="true"><span>F</span><span>i</span><span>l</span><span>i</span><span>p</span><span>e</span></span><span class="name-line surname" aria-hidden="true"><span>S</span><span>i</span><span>m</span><span>i</span><span>m</span><span>.</span></span></h1>
+            <p class="hero-lead">Sistemas que fazem<br>a rotina funcionar.</p>
+            <p class="hero-detail">Desenvolvo sistemas de gestão, interfaces web e automações sob medida para empresas e pequenos negócios.</p>
+            <div class="hero-actions"><a class="button accent" href="#projetos">Ver meus projetos <span aria-hidden="true">↗</span></a><a class="button ghost" href="https://wa.me/5531998586832?text=Ol%C3%A1%20Filipe%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20sistema.">Vamos conversar</a></div>
         </div>
-        <div class="hero-visual" aria-label="Prévia do Escala Fácil">
-            <div class="visual-label"><span>GESTÃO INTELIGENTE</span><span>FS / 2026</span></div>
-            <img fetchpriority="high" width="1265" height="720" src="assets/escala.jpg" alt="Tela de demonstração do sistema Escala Fácil, com planejamento semanal fictício">
-            <div class="visual-caption"><strong>Da ideia ao sistema.</strong><small>Software criado para resolver necessidades reais.</small></div>
+        <div class="project-preview" aria-label="Vitrine interativa">
+            <div class="preview-window">
+                <div class="preview-toolbar">
+                    <div class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <span id="preview-category">Gestão de equipes</span>
+                    <span class="preview-count" id="preview-count">01 / 04</span>
+                </div>
+                <div class="preview-image">
+                    <img id="preview-image" fetchpriority="high" width="1265" height="720" src="assets/escala.jpg" alt="Escala Fácil: quadro de planejamento semanal">
+                </div>
+                <div class="preview-bottom">
+                    <div><p class="preview-kicker">Projeto em destaque</p><h2 id="preview-name" aria-live="polite">Escala Fácil</h2></div>
+                    <a id="preview-link" class="preview-open" href="https://filipe-escala-facil-demo.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Testar Escala Fácil" title="Abrir demonstração">↗</a>
+                </div>
+            </div>
+            <div class="preview-navigation" aria-label="Selecionar projeto">
+                <button class="preview-arrow" type="button" id="preview-prev" aria-label="Projeto anterior">←</button>
+                <div class="preview-tabs" role="group" aria-label="Projetos em destaque">
+                    <button type="button" class="preview-tab" aria-label="Escala Fácil" aria-pressed="true"></button>
+                    <button type="button" class="preview-tab" aria-label="Navalha" aria-pressed="false"></button>
+                    <button type="button" class="preview-tab" aria-label="Yhago Racing" aria-pressed="false"></button>
+                    <button type="button" class="preview-tab" aria-label="Gestão de produção e consumo" aria-pressed="false"></button>
+                </div>
+                <button class="preview-arrow" type="button" id="preview-next" aria-label="Próximo projeto">→</button>
+            </div>
         </div>
     </section>
-    <section class="light" id="sobre"><div class="shell about"><div><p class="eyebrow">Sobre mim</p><h2>Organização e tecnologia no mesmo lugar.</h2></div><div><p class="big-text">Sou Filipe Simim, interessado em desenvolvimento de sistemas e em transformar processos manuais em soluções simples de operar.</p><p>Meu foco é entender qual problema precisa ser resolvido e construir ferramentas que ajudem a economizar tempo, acompanhar resultados e organizar a rotina.</p><div class="tags" aria-label="Tecnologias utilizadas"><span>HTML e CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>SQLite</span><span>Docker</span><span>GitHub</span></div></div></div></section>
+    <section class="light" id="sobre"><div class="shell about"><div><p class="eyebrow">Sobre mim</p><h2>Gosto de resolver <em>problemas reais.</em></h2></div><div><p class="big-text">Sou Filipe Simim, interessado em desenvolvimento de sistemas e em transformar processos manuais em soluções simples de operar.</p><p>Meu foco é entender qual problema precisa ser resolvido e construir ferramentas que ajudem a economizar tempo, acompanhar resultados e organizar a rotina.</p><div class="tags" aria-label="Tecnologias utilizadas"><span>HTML e CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>SQLite</span><span>Docker</span><span>GitHub</span></div></div></div></section>
     <section class="shell services" id="servicos"><div class="section-head"><p class="eyebrow">Serviços</p><h2>O que posso construir para você</h2></div>
         <div class="service-grid"><article><div class="service-icon">▦</div><h3>Sistemas de gestão</h3><p>Controles de agenda, estoque, ordens de serviço, equipes e operações do dia a dia.</p></article><article><div class="service-icon">↗</div><h3>Dashboards e automação</h3><p>Importação de planilhas, indicadores, relatórios e processos automatizados para reduzir retrabalho.</p></article><article><div class="service-icon">◈</div><h3>Sites e ferramentas digitais</h3><p>Páginas de venda, portfólios e calculadoras interativas, adaptadas para computador e celular.</p></article></div>
     </section>
-    <section class="light" id="projetos"><div class="shell projects"><div class="section-head work-head"><div><p class="eyebrow">Projetos selecionados</p><h2>Ideias que viraram sistemas.</h2></div><p>Experimente as aplicações com dados fictícios. A primeira abertura pode levar cerca de um minuto após um período sem acesso.</p></div>
+    <section class="light" id="projetos"><div class="shell projects"><div class="section-head work-head"><div><p class="eyebrow">Meu trabalho</p><h2>Projetos que você <em>pode testar.</em></h2></div><p>Experimente as aplicações com dados fictícios. A primeira abertura pode levar cerca de um minuto após um período sem acesso.</p></div>
         <div class="project-grid">
             <article class="project"><div class="project-image teal"><img loading="lazy" decoding="async" src="assets/escala.jpg" alt="Escala Fácil: agenda e cobertura semanal"></div><div class="project-body"><p class="category">Gestão de equipes</p><h3>Escala Fácil</h3><p>Planejamento 5×2, cobertura de turnos, folgas e organização de setores em um quadro semanal.</p><div class="project-bottom"><span>PHP · SQLite · Docker</span><a href="https://filipe-escala-facil-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Testar demonstração</a></div></div></article>
             <article class="project"><div class="project-image orange"><img loading="lazy" decoding="async" src="assets/navalha.jpg" alt="Navalha: gestão de barbearia"></div><div class="project-body"><p class="category">SaaS para barbearias</p><h3>Navalha</h3><p>Agendamentos, clientes, serviços, estoque, caixa e controle da equipe em um só sistema.</p><div class="project-bottom"><span>PHP · SQLite · Docker</span><a href="https://filipe-navalha-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Testar demonstração</a></div></div></article>
@@ -75,6 +99,25 @@
             <article class="project"><div class="project-image mint"><img loading="lazy" decoding="async" src="assets/marshmallow.jpg" alt="Dashboard de demonstração de alimentação coletiva"></div><div class="project-body"><p class="category">Alimentação coletiva</p><h3>Gestão de produção e consumo</h3><p>Cardápios, comensais, descartes e indicadores para acompanhar a produção de refeições.</p><div class="project-bottom"><span>MySQL · Docker · Web</span><a href="https://filipe-marshmallow-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Testar demonstração</a></div></div></article>
             <article class="project product"><div class="project-image cream"><img loading="lazy" decoding="async" src="assets/marmita.png" alt="Marmita no Preço, calculadora digital de custos"></div><div class="project-body"><p class="category">Produto digital</p><h3>Marmita no Preço</h3><p>Calculadora de custos e preços de venda para quem prepara marmitas. Acesse a página do produto e experimente a simulação.</p><div class="project-bottom"><span>HTML · CSS · JavaScript</span><a href="marmita-no-preco/" target="_blank" rel="noopener noreferrer">Acessar produto</a></div></div></article>
         </div></div></section>
+    <section class="lab-section" id="jogo"><div class="shell lab-layout">
+        <div class="lab-copy">
+            <p class="eyebrow">Laboratório interativo</p>
+            <h2>Uma pausa<br>para <em>brincar.</em></h2>
+            <p>Desenvolvimento também é experimentação. Fiz um pequeno desafio de reflexos que roda direto no navegador.</p>
+            <p class="lab-instruction">Capture os bugs em 20 segundos e tente superar seu recorde.</p>
+        </div>
+        <div class="game-card">
+            <div class="game-header"><span class="game-label">Mini game</span><span class="game-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="game-intro"><h2>Caça-bugs<span>.</span></h2><p>Encontre o bug antes que o tempo acabe!</p></div>
+            <div class="game-scoreboard"><div><span>Pontos</span><strong id="game-score">0</strong></div><div><span>Tempo</span><strong id="game-time">20s</strong></div><div><span>Recorde</span><strong id="game-best">0</strong></div></div>
+            <div class="game-board" role="group" aria-label="Tabuleiro do caça-bugs">
+                <button type="button" class="game-tile" aria-label="Casa 1" disabled></button><button type="button" class="game-tile" aria-label="Casa 2" disabled></button><button type="button" class="game-tile" aria-label="Casa 3" disabled></button>
+                <button type="button" class="game-tile" aria-label="Casa 4" disabled></button><button type="button" class="game-tile" aria-label="Casa 5" disabled></button><button type="button" class="game-tile" aria-label="Casa 6" disabled></button>
+                <button type="button" class="game-tile" aria-label="Casa 7" disabled></button><button type="button" class="game-tile" aria-label="Casa 8" disabled></button><button type="button" class="game-tile" aria-label="Casa 9" disabled></button>
+            </div>
+            <div class="game-footer"><button type="button" id="game-start" class="game-start">Jogar agora <span aria-hidden="true">▶</span></button><p id="game-status" role="status">20 segundos. Quantos bugs você captura?</p></div>
+        </div>
+    </div></section>
     <section class="shell process" id="processo"><div class="section-head"><p class="eyebrow">Processo</p><h2>Do problema à solução.</h2></div><div class="process-grid"><article><h3>Conversa inicial</h3><p>Entendemos seu objetivo, sua rotina e o que o sistema precisa fazer.</p></article><article><h3>Proposta clara</h3><p>Combinamos a funcionalidade, os prazos e o formato de entrega.</p></article><article><h3>Construção e demonstração</h3><p>Você acompanha versões de teste antes da implantação.</p></article><article><h3>Entrega</h3><p>Conferimos a solução e orientamos como utilizar o sistema.</p></article></div></section>
     <section class="contact" id="contato"><div class="shell contact-inner"><div><p class="eyebrow">Contato</p><h2>Tem uma ideia?<br>Vamos conversar.</h2><p>Me conte o que você precisa resolver e vamos avaliar uma solução.</p></div><div class="contact-links"><a class="button dark" href="https://wa.me/5531998586832?text=Ol%C3%A1%20Filipe%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20sistema.">Conversar no WhatsApp</a><a class="mail" href="https://wa.me/5531998586832">(31) 99858-6832</a><a class="github" href="https://github.com/FilipeSimim" target="_blank" rel="noopener noreferrer">Meu GitHub</a></div></div></section>
 </main>
